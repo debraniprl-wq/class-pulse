@@ -6,7 +6,7 @@ A modern student productivity web application designed to simplify academic plan
 
 ## 📸 Dashboard Preview
 
-![ClassPulse Dashboard](./assets/class-pulse.png)
+![ClassPulse Dashboard](class-pulse.png)
 
 ## ✨ Features
 
